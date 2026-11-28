@@ -45,7 +45,7 @@
             "open_issues": 14,
             "owner": "3dreamengine",
             "repo": "3DreamEngine",
-            "stars": 513,
+            "stars": 508,
             "topics": [
               "2d",
               "3",
@@ -422,7 +422,7 @@
             "open_issues": 8,
             "owner": "kikito",
             "repo": "anim8",
-            "stars": 1006,
+            "stars": 1004,
             "topics": []
           },
           "first_seen": "2026-08-29T00:07:46.551Z"
@@ -1098,7 +1098,7 @@
             "open_issues": 16,
             "owner": "Ulydev",
             "repo": "push",
-            "stars": 675,
+            "stars": 676,
             "topics": []
           },
           "first_seen": "2026-08-29T00:07:46.551Z"
@@ -2677,7 +2677,7 @@
             "open_issues": 1,
             "owner": "speakk",
             "repo": "lighter",
-            "stars": 45,
+            "stars": 46,
             "topics": [
               "dynamic-lighting",
               "lighting",
@@ -3120,7 +3120,7 @@
             "open_issues": 0,
             "owner": "AryaBlue",
             "repo": "Lua-Opus",
-            "stars": 8,
+            "stars": 9,
             "topics": []
           },
           "first_seen": "2026-08-29T00:07:46.551Z"
@@ -3589,7 +3589,7 @@
             "open_issues": 15,
             "owner": "kikito",
             "repo": "bump.lua",
-            "stars": 1107,
+            "stars": 1105,
             "topics": []
           },
           "first_seen": "2026-08-29T00:07:46.551Z"
@@ -3702,7 +3702,7 @@
             "id": 62519414,
             "language": "C",
             "license": "MIT",
-            "last_commit": "2026-11-27T23:06:05Z",
+            "last_commit": "2026-11-28T00:36:08Z",
             "open_issues": 27,
             "owner": "bjornbytes",
             "repo": "lovr",
@@ -4035,7 +4035,7 @@
             "open_issues": 20,
             "owner": "vrld",
             "repo": "moonshine",
-            "stars": 734,
+            "stars": 735,
             "topics": []
           },
           "first_seen": "2026-08-29T00:07:46.551Z"
@@ -4246,7 +4246,7 @@
             "open_issues": 7,
             "owner": "kikito",
             "repo": "tween.lua",
-            "stars": 664,
+            "stars": 663,
             "topics": []
           },
           "first_seen": "2026-08-29T00:07:46.551Z"
@@ -4454,7 +4454,7 @@
             "open_issues": 9,
             "owner": "sonoro1234",
             "repo": "LuaJIT-ImGui",
-            "stars": 317,
+            "stars": 318,
             "topics": [
               "imgui",
               "luajit",
@@ -6106,7 +6106,7 @@
             "open_issues": 241,
             "owner": "AppImage",
             "repo": "AppImageKit",
-            "stars": 9474,
+            "stars": 9476,
             "topics": [
               "appimage",
               "applications",
@@ -6159,7 +6159,7 @@
             "open_issues": 29,
             "owner": "pfirsich",
             "repo": "makelove",
-            "stars": 214,
+            "stars": 215,
             "topics": []
           },
           "first_seen": "2026-08-29T00:07:46.551Z"
@@ -6464,8 +6464,8 @@
             "id": 44119302,
             "language": null,
             "license": "CC0-1.0",
-            "last_commit": "2026-07-28T13:25:56Z",
-            "open_issues": 1,
+            "last_commit": "2026-11-28T18:01:47Z",
+            "open_issues": 0,
             "owner": "pico-8",
             "repo": "awesome-PICO-8",
             "stars": 3095,
@@ -6513,7 +6513,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T23:44:25.253Z",
+    "last_updated": "2026-11-28T22:14:28.451Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of amazingly awesome LÖVE libraries, resources and shiny things.",
@@ -6525,7 +6525,7 @@
       "open_issues": 2,
       "owner": "love2d-community",
       "repo": "awesome-love2d",
-      "stars": 4575,
+      "stars": 4576,
       "topics": [
         "awesome",
         "awesome-list",
