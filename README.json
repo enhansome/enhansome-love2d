@@ -45,7 +45,7 @@
             "open_issues": 14,
             "owner": "3dreamengine",
             "repo": "3DreamEngine",
-            "stars": 508,
+            "stars": 509,
             "topics": [
               "2d",
               "3",
@@ -76,7 +76,7 @@
             "open_issues": 6,
             "owner": "rozenmad",
             "repo": "Menori",
-            "stars": 306,
+            "stars": 307,
             "topics": [
               "3d",
               "love2d",
@@ -1781,7 +1781,7 @@
             "open_issues": 23,
             "owner": "rxi",
             "repo": "lume",
-            "stars": 1249,
+            "stars": 1250,
             "topics": []
           },
           "first_seen": "2026-08-29T00:07:46.551Z"
@@ -2016,7 +2016,7 @@
             "language": "Lua",
             "license": null,
             "last_commit": "2026-07-28T15:05:38Z",
-            "open_issues": 5,
+            "open_issues": 6,
             "owner": "Miisan-png",
             "repo": "Love-Dialogue",
             "stars": 87,
@@ -2777,7 +2777,7 @@
             "open_issues": 17,
             "owner": "excessive",
             "repo": "cpml",
-            "stars": 355,
+            "stars": 356,
             "topics": [
               "math"
             ]
@@ -3589,7 +3589,7 @@
             "open_issues": 15,
             "owner": "kikito",
             "repo": "bump.lua",
-            "stars": 1105,
+            "stars": 1106,
             "topics": []
           },
           "first_seen": "2026-08-29T00:07:46.551Z"
@@ -4433,7 +4433,7 @@
             "open_issues": 27,
             "owner": "slages",
             "repo": "love-imgui",
-            "stars": 351,
+            "stars": 352,
             "topics": []
           },
           "first_seen": "2026-08-29T00:07:46.551Z"
@@ -6106,7 +6106,7 @@
             "open_issues": 241,
             "owner": "AppImage",
             "repo": "AppImageKit",
-            "stars": 9476,
+            "stars": 9478,
             "topics": [
               "appimage",
               "applications",
@@ -6159,7 +6159,7 @@
             "open_issues": 29,
             "owner": "pfirsich",
             "repo": "makelove",
-            "stars": 215,
+            "stars": 216,
             "topics": []
           },
           "first_seen": "2026-08-29T00:07:46.551Z"
@@ -6447,7 +6447,7 @@
             "open_issues": 52,
             "owner": "LewisJEllis",
             "repo": "awesome-lua",
-            "stars": 4598,
+            "stars": 4597,
             "topics": []
           },
           "first_seen": "2026-08-29T00:07:46.551Z"
@@ -6513,7 +6513,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:14:28.451Z",
+    "last_updated": "2026-11-29T22:16:20.296Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of amazingly awesome LÖVE libraries, resources and shiny things.",
