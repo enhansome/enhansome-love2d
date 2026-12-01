@@ -19,7 +19,7 @@
             "open_issues": 3,
             "owner": "groverburger",
             "repo": "g3d",
-            "stars": 848,
+            "stars": 849,
             "topics": [
               "g3d",
               "love2d",
@@ -45,7 +45,7 @@
             "open_issues": 14,
             "owner": "3dreamengine",
             "repo": "3DreamEngine",
-            "stars": 509,
+            "stars": 510,
             "topics": [
               "2d",
               "3",
@@ -822,7 +822,7 @@
             "open_issues": 13,
             "owner": "love2d-community",
             "repo": "love-api",
-            "stars": 382,
+            "stars": 383,
             "topics": [
               "love2d",
               "lua"
@@ -846,7 +846,7 @@
             "open_issues": 6,
             "owner": "rxi",
             "repo": "lurker",
-            "stars": 382,
+            "stars": 381,
             "topics": []
           },
           "first_seen": "2026-08-29T00:07:46.551Z"
@@ -1654,7 +1654,7 @@
             "open_issues": 10,
             "owner": "Concord-Studio",
             "repo": "Concord",
-            "stars": 325,
+            "stars": 324,
             "topics": [
               "ecs",
               "game-development",
@@ -1781,7 +1781,7 @@
             "open_issues": 23,
             "owner": "rxi",
             "repo": "lume",
-            "stars": 1250,
+            "stars": 1248,
             "topics": []
           },
           "first_seen": "2026-08-29T00:07:46.551Z"
@@ -2445,7 +2445,7 @@
             "open_issues": 6,
             "owner": "tesselode",
             "repo": "baton",
-            "stars": 266,
+            "stars": 265,
             "topics": []
           },
           "first_seen": "2026-08-29T00:07:46.551Z"
@@ -3397,7 +3397,7 @@
             "open_issues": 9,
             "owner": "Yonaba",
             "repo": "30log",
-            "stars": 485,
+            "stars": 484,
             "topics": [
               "lua",
               "object-oriented",
@@ -3706,7 +3706,7 @@
             "open_issues": 27,
             "owner": "bjornbytes",
             "repo": "lovr",
-            "stars": 2634,
+            "stars": 2635,
             "topics": [
               "game-engine",
               "gamedev",
@@ -3738,7 +3738,7 @@
             "open_issues": 8,
             "owner": "lovebrew",
             "repo": "lovepotion",
-            "stars": 725,
+            "stars": 726,
             "topics": []
           },
           "first_seen": "2026-08-29T00:07:46.551Z"
@@ -4132,7 +4132,7 @@
             "open_issues": 67,
             "owner": "lunarmodules",
             "repo": "busted",
-            "stars": 1651,
+            "stars": 1650,
             "topics": [
               "lua",
               "testing"
@@ -5136,7 +5136,7 @@
             "open_issues": 0,
             "owner": "MikuAuahDark",
             "repo": "lily",
-            "stars": 116,
+            "stars": 115,
             "topics": [
               "async",
               "event",
@@ -5388,27 +5388,6 @@
         },
         {
           "node_type": "item",
-          "title": "particle-system-playground",
-          "description": "A basic LÖVE particle system editor.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Particle system playground for LÖVE 11",
-            "homepage": null,
-            "id": 111886533,
-            "language": "Lua",
-            "license": null,
-            "last_commit": "2019-10-03T11:18:52Z",
-            "open_issues": 0,
-            "owner": "santoslove",
-            "repo": "particle-system-playground",
-            "stars": 14,
-            "topics": []
-          },
-          "first_seen": "2026-08-29T00:07:46.551Z"
-        },
-        {
-          "node_type": "item",
           "title": "Flirt",
           "description": "LÖVE version manager; allows to switch between multiple versions of engine on same machine.",
           "children": [],
@@ -5446,6 +5425,27 @@
             "open_issues": 0,
             "owner": "vinnyhorgan",
             "repo": "lovely-engine",
+            "stars": 13,
+            "topics": []
+          },
+          "first_seen": "2026-08-29T00:07:46.551Z"
+        },
+        {
+          "node_type": "item",
+          "title": "particle-system-playground",
+          "description": "A basic LÖVE particle system editor.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Particle system playground for LÖVE 11",
+            "homepage": null,
+            "id": 111886533,
+            "language": "Lua",
+            "license": null,
+            "last_commit": "2019-10-03T11:18:52Z",
+            "open_issues": 0,
+            "owner": "santoslove",
+            "repo": "particle-system-playground",
             "stars": 13,
             "topics": []
           },
@@ -5838,7 +5838,7 @@
                 "open_issues": 45,
                 "owner": "EmmyLua",
                 "repo": "VSCode-EmmyLua",
-                "stars": 756,
+                "stars": 755,
                 "topics": [
                   "emmylua"
                 ]
@@ -5861,7 +5861,7 @@
                 "open_issues": 0,
                 "owner": "rm-code",
                 "repo": "love-IDEA-plugin",
-                "stars": 60,
+                "stars": 59,
                 "topics": [
                   "intellij",
                   "intellij-plugin",
@@ -6103,7 +6103,7 @@
             "language": null,
             "license": "NOASSERTION",
             "last_commit": "2026-07-26T18:38:02Z",
-            "open_issues": 241,
+            "open_issues": 240,
             "owner": "AppImage",
             "repo": "AppImageKit",
             "stars": 9478,
@@ -6444,10 +6444,10 @@
             "language": null,
             "license": null,
             "last_commit": "2024-08-11T17:32:00Z",
-            "open_issues": 52,
+            "open_issues": 51,
             "owner": "LewisJEllis",
             "repo": "awesome-lua",
-            "stars": 4597,
+            "stars": 4598,
             "topics": []
           },
           "first_seen": "2026-08-29T00:07:46.551Z"
@@ -6468,7 +6468,7 @@
             "open_issues": 0,
             "owner": "pico-8",
             "repo": "awesome-PICO-8",
-            "stars": 3095,
+            "stars": 3096,
             "topics": [
               "8-bit-computer",
               "8bit",
@@ -6513,7 +6513,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T22:16:20.296Z",
+    "last_updated": "2026-12-01T06:07:46.870Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of amazingly awesome LÖVE libraries, resources and shiny things.",
@@ -6525,7 +6525,7 @@
       "open_issues": 2,
       "owner": "love2d-community",
       "repo": "awesome-love2d",
-      "stars": 4576,
+      "stars": 4575,
       "topics": [
         "awesome",
         "awesome-list",
