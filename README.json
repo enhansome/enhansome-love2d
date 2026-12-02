@@ -391,7 +391,7 @@
             "id": 571810885,
             "language": "Lua",
             "license": null,
-            "last_commit": "2026-11-22T17:04:36Z",
+            "last_commit": "2026-12-01T20:35:14Z",
             "open_issues": 1,
             "owner": "Safebox36",
             "repo": "OdaiHTN",
@@ -1607,7 +1607,7 @@
             "open_issues": 0,
             "owner": "bakpakin",
             "repo": "tiny-ecs",
-            "stars": 791,
+            "stars": 792,
             "topics": [
               "entity-component",
               "entity-component-system",
@@ -1977,7 +1977,7 @@
             "open_issues": 49,
             "owner": "PrismRL",
             "repo": "prism",
-            "stars": 126,
+            "stars": 125,
             "topics": []
           },
           "first_seen": "2026-08-29T00:07:46.551Z"
@@ -3706,7 +3706,7 @@
             "open_issues": 27,
             "owner": "bjornbytes",
             "repo": "lovr",
-            "stars": 2635,
+            "stars": 2636,
             "topics": [
               "game-engine",
               "gamedev",
@@ -4309,7 +4309,7 @@
             "open_issues": 0,
             "owner": "rxi",
             "repo": "tick",
-            "stars": 209,
+            "stars": 210,
             "topics": []
           },
           "first_seen": "2026-08-29T00:07:46.551Z"
@@ -6468,7 +6468,7 @@
             "open_issues": 0,
             "owner": "pico-8",
             "repo": "awesome-PICO-8",
-            "stars": 3096,
+            "stars": 3097,
             "topics": [
               "8-bit-computer",
               "8bit",
@@ -6513,7 +6513,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T06:07:46.870Z",
+    "last_updated": "2026-12-02T13:16:19.870Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of amazingly awesome LÖVE libraries, resources and shiny things.",
@@ -6525,7 +6525,7 @@
       "open_issues": 2,
       "owner": "love2d-community",
       "repo": "awesome-love2d",
-      "stars": 4575,
+      "stars": 4576,
       "topics": [
         "awesome",
         "awesome-list",
